@@ -1,3 +1,3 @@
 isle wiki!
 
-* [List of stylized facts](List_of_stylized_facts)
+* [List of stylized facts](List of stylized facts)
